@@ -27,7 +27,7 @@ Internal identifier: `LSIT-NZ-001`
 First known sighting: 12 October, 2012 \
 Last known sighting: 25 May, 2022 <a href="https://www.facebook.com/LeopardsealsightingsNZ/posts/1737416676600872/">[source]</a>
 
-![Identification guide for Owha, courtesy of leopardseals.org](https://www.leopardseals.org/wp-content/uploads/2019/06/NZ001-OWHA-Leopard-Seal-ID-catalogue_500.jpg)
+[![Identification guide for Owha, courtesy of leopardseals.org](https://www.leopardseals.org/wp-content/uploads/2019/06/NZ001-OWHA-Leopard-Seal-ID-catalogue_500.jpg)](https://www.leopardseals.org/owha-nz-leopard-seal/#:~:text=Click%20image%20for%20a%20full%2Dsized%20version%20of%20Owha%27s%20catalogue%20information)
 
 ---
 
