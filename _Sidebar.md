@@ -2,7 +2,7 @@
 
 - [Home](Home)
 - [Project History](Project-History)
-- [Project Overview](Project-Overview)
+<!-- [Project Overview](Project-Overview)
 - [Architecture](Architecture)
 - [Database](Database)
 
@@ -24,4 +24,4 @@
 
 ## Policies
 
-- [Data Management](https://github.com/...)
+- [Data Management](https://github.com/...) -->
